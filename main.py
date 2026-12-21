@@ -1,4 +1,4 @@
-"""RAG Retrievers & Rerankers Directory — CLI.
+"""RAG Retrievers & Rerankers Directory: CLI.
 
 Search, filter, and export a curated registry of retrieval/reranking tools, and
 regenerate the README from it.

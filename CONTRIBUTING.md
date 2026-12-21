@@ -2,11 +2,11 @@
 
 This is a curated directory of public **RAG retrieval & reranking tools**.
 Listings are pointers to upstream repos/model cards/homepages (name, org,
-category, license) — no third-party code is vendored.
+category, license): no third-party code is vendored.
 
 ## Add or update an entry
 
-1. Edit [`data.py`](data.py) — add a `Tool(...)` with the correct category, the
+1. Edit [`data.py`](data.py): add a `Tool(...)` with the correct category, the
    `open_source` flag, the EXACT license (or `"Proprietary"`), a short note, and
    the canonical link (GitHub repo / model card for OSS, homepage for hosted
    services). Omit anything you can't verify.
@@ -16,7 +16,7 @@ category, license) — no third-party code is vendored.
 
 ## Quality bar
 
-- Keep the focus on **retrieval & reranking** — not RAG orchestration
+- Keep the focus on **retrieval & reranking**: not RAG orchestration
   frameworks, embedding models, or vector databases.
 - Record the EXACT license for OSS tools; mark hosted-only services `Proprietary`.
 - `python main.py generate` must leave `README.md` unchanged in CI.

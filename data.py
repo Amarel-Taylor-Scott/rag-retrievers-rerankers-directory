@@ -1,6 +1,6 @@
-"""RAG Retrievers & Rerankers Directory — curated registry.
+"""RAG Retrievers & Rerankers Directory: curated registry.
 
-A catalog of the **retrieval + reranking** layer of RAG — sparse/lexical
+A catalog of the **retrieval + reranking** layer of RAG: sparse/lexical
 retrieval, late-interaction retrieval, reranker libraries, open-weight reranker
 models, and managed reranking APIs.
 
@@ -49,7 +49,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public retrieval/reranking tools (links only).
+# Registry: curated, public retrieval/reranking tools (links only).
 # Licenses verified to best effort; uncertain ones omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -70,6 +70,14 @@ TOOLS: list[Tool] = [
          "https://github.com/castorini/pyserini", True, "Apache-2.0",
          note="Reproducible IR with sparse & dense retrieval (Lucene/FAISS).",
          tags=("ir", "lucene", "research")),
+    Tool("bm25lite", "Amarel-Taylor-Scott", Category.sparse_retrieval,
+         "https://github.com/Amarel-Taylor-Scott/bm25lite", True, "MIT",
+         note="Pure-stdlib, persistable Okapi BM25 lexical search index for RAG retrieval (build, query, save/load with zero dependencies).",
+         tags=("bm25", "lexical", "stdlib", "python")),
+    Tool("org-brain-generator", "Teleion Labs", Category.sparse_retrieval,
+         "https://github.com/Amarel-Taylor-Scott/org-brain-generator", True, "MIT",
+         note="Pure-stdlib 384-d hybrid vector + SQLite FTS5 BM25 RRF retrieval and Analog 0-100 Org Brain engine (70% default usable confidence) with STDIO/HTTP MCP server.",
+         tags=("hybrid", "bm25", "rrf", "fts5", "mcp", "org-brain")),
 
     # --- Late-interaction retrieval ---
     Tool("FastPlaid", "LightOn", Category.late_interaction,
@@ -102,6 +110,10 @@ TOOLS: list[Tool] = [
          "https://github.com/UKPLab/sentence-transformers", True, "Apache-2.0",
          note="Bi-encoders & cross-encoders for retrieval and reranking.",
          tags=("cross-encoder", "popular")),
+    Tool("rrfuse", "Amarel-Taylor-Scott", Category.reranker_lib,
+         "https://github.com/Amarel-Taylor-Scott/rrfuse", True, "MIT",
+         note="Pure-stdlib multi-retriever rank fusion and reranking library (Reciprocal Rank Fusion, Pareto/nondominated fusion, calibrated score fusion, Borda/CombMNZ, nDCG).",
+         tags=("rrf", "fusion", "reranking", "pareto", "stdlib")),
 
     # --- Reranker models (open weights) ---
     Tool("Qwen3-Reranker-0.6B", "Qwen", Category.reranker_model,
